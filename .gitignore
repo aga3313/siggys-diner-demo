@@ -1,0 +1,3 @@
+# Local dev tooling — not part of the deployed site
+serve.ps1
+.claude/
